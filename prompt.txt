@@ -1,0 +1,3 @@
+The Drama Queen Houseplant bounty on make.fun asks for a program that, when run in a sandbox, prints exactly one dramatic and funny line from the point of view of an unwatered houseplant. The run must complete, finish quickly, and be deterministic, so two runs produce the identical output.
+
+This entry is a small Python program using only the standard library. It prints a single fixed line: the plant complains about nine days without water and its leaves auditioning for autumn, then lands a deadpan twist — it was plastic all along, so it is the only one in the room thriving. After printing, the program best-effort writes the same line to entry.txt in the grader output directory and always exits 0.
